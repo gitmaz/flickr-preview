@@ -1,0 +1,47 @@
+/* Flickr Viewer Block Editor Styles */
+.flickr-viewer-block-editor {
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+    background-color: #f9f9f9;
+}
+
+.flickr-viewer-preview {
+    text-align: center;
+    padding: 20px;
+}
+
+.flickr-viewer-preview h4 {
+    margin-top: 0;
+    color: #333;
+}
+
+.flickr-viewer-preview p {
+    margin: 8px 0;
+    color: #666;
+}
+
+.flickr-viewer-preview strong {
+    color: #333;
+}
+
+/* Block editor specific styles */
+.wp-block-flickr-viewer-flickr-gallery {
+    margin: 20px 0;
+}
+
+.wp-block-flickr-viewer-flickr-gallery .components-placeholder {
+    min-height: 200px;
+}
+
+.wp-block-flickr-viewer-flickr-gallery .components-placeholder__label {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.wp-block-flickr-viewer-flickr-gallery .components-placeholder__instructions {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
